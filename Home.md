@@ -1,1 +1,1 @@
-Welcome to the first-article wiki!
+自古逢秋悲寂寥
